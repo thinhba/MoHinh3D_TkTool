@@ -1,5 +1,5 @@
 {
- "phienban": 2,
+ "phienban": 3,
  "ten": "Thư viện mẫu 3D TkTool",
  "mau": [
   {
@@ -26,6 +26,42 @@
    "ten": "Cây dừa Nam Bộ",
    "tep": "Cay/cay_dua_nam_bo.glb",
    "anh": "HinhAnh/cay_dua_nam_bo.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "cay_bang_chi_tiet",
+   "loai": "cay",
+   "ten": "Cây bàng (chi tiết)",
+   "tep": "Cay/cay_bang_chi_tiet.glb",
+   "anh": "HinhAnh/cay_bang_chi_tiet.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "cay_sao_den_vn",
+   "loai": "cay",
+   "ten": "Cây sao đen",
+   "tep": "Cay/cay_sao_den_vn.glb",
+   "anh": "HinhAnh/cay_sao_den_vn.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "cay_tre_vn",
+   "loai": "cay",
+   "ten": "Bụi tre",
+   "tep": "Cay/cay_tre_vn.glb",
+   "anh": "HinhAnh/cay_tre_vn.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "cay_chuoi_vn",
+   "loai": "cay",
+   "ten": "Cây chuối",
+   "tep": "Cay/cay_chuoi_vn.glb",
+   "anh": "HinhAnh/cay_chuoi_vn.png",
    "macdinh": true,
    "nguon": "TkTool"
   },
@@ -80,6 +116,60 @@
    "ten": "Quán ăn",
    "tep": "Nha/quan_an_vn.glb",
    "anh": "HinhAnh/quan_an_vn.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "nha_cap_4_mien_tay_1_san_vuon",
+   "loai": "nha",
+   "ten": "Nhà cấp 4 miền Tây sân vườn",
+   "tep": "Nha/nha_cap_4_mien_tay_1_san_vuon.glb",
+   "anh": "HinhAnh/nha_cap_4_mien_tay_1_san_vuon.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "nha_cap_4_mien_tay_2_nha_ong",
+   "loai": "nha",
+   "ten": "Nhà ống cấp 4 miền Tây",
+   "tep": "Nha/nha_cap_4_mien_tay_2_nha_ong.glb",
+   "anh": "HinhAnh/nha_cap_4_mien_tay_2_nha_ong.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "nha_cap_4_mien_tay_3_nha_san_ven_song",
+   "loai": "nha",
+   "ten": "Nhà sàn ven sông",
+   "tep": "Nha/nha_cap_4_mien_tay_3_nha_san_ven_song.glb",
+   "anh": "HinhAnh/nha_cap_4_mien_tay_3_nha_san_ven_song.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "nha_mien_bac_1_ba_gian_truyen_thong",
+   "loai": "nha",
+   "ten": "Nhà ba gian Bắc Bộ",
+   "tep": "Nha/nha_mien_bac_1_ba_gian_truyen_thong.glb",
+   "anh": "HinhAnh/nha_mien_bac_1_ba_gian_truyen_thong.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "nha_mien_bac_2_nha_ong_mai_ngoi_2_tang",
+   "loai": "nha",
+   "ten": "Nhà ống mái ngói 2 tầng",
+   "tep": "Nha/nha_mien_bac_2_nha_ong_mai_ngoi_2_tang.glb",
+   "anh": "HinhAnh/nha_mien_bac_2_nha_ong_mai_ngoi_2_tang.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "nha_mien_bac_3_nha_vuon_chu_L_mai_ngoi",
+   "loai": "nha",
+   "ten": "Nhà vườn chữ L mái ngói",
+   "tep": "Nha/nha_mien_bac_3_nha_vuon_chu_L_mai_ngoi.glb",
+   "anh": "HinhAnh/nha_mien_bac_3_nha_vuon_chu_L_mai_ngoi.png",
    "macdinh": true,
    "nguon": "TkTool"
   },
