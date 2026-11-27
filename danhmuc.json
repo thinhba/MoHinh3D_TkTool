@@ -1,5 +1,5 @@
 {
- "phienban": 1,
+ "phienban": 2,
  "ten": "Thư viện mẫu 3D TkTool",
  "mau": [
   {
@@ -458,6 +458,69 @@
    "nguon": "Kenney (CC0)",
    "phia": 2,
    "bo": "Cần vuông (Kenney)"
+  },
+  {
+   "id": "co_tham_lon_tu_nhien",
+   "loai": "co",
+   "ten": "Thảm cỏ tự nhiên",
+   "tep": "Co/co_tham_lon_tu_nhien.glb",
+   "anh": "HinhAnh/co_tham_lon_tu_nhien.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "co_bui_ven_duong",
+   "loai": "co",
+   "ten": "Cỏ bụi ven đường",
+   "tep": "Co/co_bui_ven_duong.glb",
+   "anh": "HinhAnh/co_bui_ven_duong.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "co_lau_cao_ven_kenh",
+   "loai": "co",
+   "ten": "Cỏ lau ven kênh",
+   "tep": "Co/co_lau_cao_ven_kenh.glb",
+   "anh": "HinhAnh/co_lau_cao_ven_kenh.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "bui_cay_la_dai_nhiet_doi",
+   "loai": "co",
+   "ten": "Bụi cây lá dài",
+   "tep": "Co/bui_cay_la_dai_nhiet_doi.glb",
+   "anh": "HinhAnh/bui_cay_la_dai_nhiet_doi.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "hoa_cuc_vang_bo_vien",
+   "loai": "co",
+   "ten": "Hoa cúc vàng",
+   "tep": "Co/hoa_cuc_vang_bo_vien.glb",
+   "anh": "HinhAnh/hoa_cuc_vang_bo_vien.png",
+   "macdinh": false,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "hoa_muoi_gio_tham",
+   "loai": "co",
+   "ten": "Hoa mười giờ",
+   "tep": "Co/hoa_muoi_gio_tham.glb",
+   "anh": "HinhAnh/hoa_muoi_gio_tham.png",
+   "macdinh": false,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "hoa_trang_do_vn",
+   "loai": "co",
+   "ten": "Hoa trang đỏ",
+   "tep": "Co/hoa_trang_do_vn.glb",
+   "anh": "HinhAnh/hoa_trang_do_vn.png",
+   "macdinh": false,
+   "nguon": "TkTool"
   }
  ]
 }

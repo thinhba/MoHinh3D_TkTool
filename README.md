@@ -1,6 +1,6 @@
 # Thư viện mẫu 3D TkTool
 
-Mẫu nhà, cây, xe, đèn chiếu sáng (GLB) dùng cho chức năng Mô phỏng 3D của TkTool.
+Mẫu nhà, cây, cỏ và thực vật thấp, xe, đèn chiếu sáng (GLB) dùng cho chức năng Mô phỏng 3D của TkTool.
 
 - `danhmuc.json`: danh mục mẫu (mã, loại, tên, tệp, ảnh, mặc định chọn).
 - Mẫu có nguồn `TkTool`: mẫu Việt Nam do TkTool dựng.
