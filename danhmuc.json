@@ -1,5 +1,5 @@
 {
- "phienban": 3,
+ "phienban": 4,
  "ten": "Thư viện mẫu 3D TkTool",
  "mau": [
   {
@@ -63,6 +63,33 @@
    "tep": "Cay/cay_chuoi_vn.glb",
    "anh": "HinhAnh/cay_chuoi_vn.png",
    "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "cay_cau_vn",
+   "loai": "cay",
+   "ten": "Cây cau",
+   "tep": "Cay/cay_cau_vn.glb",
+   "anh": "HinhAnh/cay_cau_vn.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "cay_mai_vang_vn",
+   "loai": "cay",
+   "ten": "Cây mai vàng",
+   "tep": "Cay/cay_mai_vang_vn.glb",
+   "anh": "HinhAnh/cay_mai_vang_vn.png",
+   "macdinh": false,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "cay_dao_tet_vn",
+   "loai": "cay",
+   "ten": "Cây đào Tết",
+   "tep": "Cay/cay_dao_tet_vn.glb",
+   "anh": "HinhAnh/cay_dao_tet_vn.png",
+   "macdinh": false,
    "nguon": "TkTool"
   },
   {
@@ -170,6 +197,60 @@
    "ten": "Nhà vườn chữ L mái ngói",
    "tep": "Nha/nha_mien_bac_3_nha_vuon_chu_L_mai_ngoi.glb",
    "anh": "HinhAnh/nha_mien_bac_3_nha_vuon_chu_L_mai_ngoi.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "nha_pho_4_tang_hien_dai_vn",
+   "loai": "nha",
+   "ten": "Nhà phố 4 tầng hiện đại",
+   "tep": "Nha/nha_pho_4_tang_hien_dai_vn.glb",
+   "anh": "HinhAnh/nha_pho_4_tang_hien_dai_vn.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "nha_pho_tan_co_dien_vn",
+   "loai": "nha",
+   "ten": "Nhà phố tân cổ điển",
+   "tep": "Nha/nha_pho_tan_co_dien_vn.glb",
+   "anh": "HinhAnh/nha_pho_tan_co_dien_vn.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "nha_pho_co_vn",
+   "loai": "nha",
+   "ten": "Nhà phố cổ",
+   "tep": "Nha/nha_pho_co_vn.glb",
+   "anh": "HinhAnh/nha_pho_co_vn.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "quan_ca_phe_vn",
+   "loai": "nha",
+   "ten": "Quán cà phê",
+   "tep": "Nha/quan_ca_phe_vn.glb",
+   "anh": "HinhAnh/quan_ca_phe_vn.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "cua_hang_tap_hoa_nho_vn",
+   "loai": "nha",
+   "ten": "Tạp hóa nhỏ",
+   "tep": "Nha/cua_hang_tap_hoa_nho_vn.glb",
+   "anh": "HinhAnh/cua_hang_tap_hoa_nho_vn.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "tiem_sua_xe_nho_vn",
+   "loai": "nha",
+   "ten": "Tiệm sửa xe nhỏ",
+   "tep": "Nha/tiem_sua_xe_nho_vn.glb",
+   "anh": "HinhAnh/tiem_sua_xe_nho_vn.png",
    "macdinh": true,
    "nguon": "TkTool"
   },
@@ -610,6 +691,24 @@
    "tep": "Co/hoa_trang_do_vn.glb",
    "anh": "HinhAnh/hoa_trang_do_vn.png",
    "macdinh": false,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "tru_dien_ha_the_vn",
+   "loai": "dien",
+   "ten": "Trụ điện hạ thế 0.4 kV",
+   "tep": "Dien/tru_dien_ha_the_vn.glb",
+   "anh": "HinhAnh/tru_dien_ha_the_vn.png",
+   "macdinh": true,
+   "nguon": "TkTool"
+  },
+  {
+   "id": "tru_dien_trung_the_vn",
+   "loai": "dien",
+   "ten": "Trụ điện trung thế 22 kV",
+   "tep": "Dien/tru_dien_trung_the_vn.glb",
+   "anh": "HinhAnh/tru_dien_trung_the_vn.png",
+   "macdinh": true,
    "nguon": "TkTool"
   }
  ]
